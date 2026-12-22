@@ -90,9 +90,5 @@ GitHub: https://github.com/Dharanipottipadu
 
 ⭐ If you find this project interesting, feel free to explore the simulation!
 
-## 🚀 Simulation
 
-The complete project was built and tested using Wokwi.
-
-🔗 **Wokwi Project:** https://wokwi.com/projects/484097828541736961
 
